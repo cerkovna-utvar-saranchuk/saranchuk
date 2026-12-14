@@ -2,7 +2,7 @@
 <html lang="uk">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="20261212201822">
+<meta name="build" content="20261214153716">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Саранчук — ювелірна майстерня</title>
 <meta name="description" content="Ювелірна майстерня Саранчук. Церковне начиння та наперсні хрести у філіграні зі срібла й золота, ручна робота на замовлення, доставка по всьому світу">
@@ -336,8 +336,9 @@ const GROUPS = [
   ["vintsi","Вінці для вінчання","Wedding crowns","Cununii"],
   ["vinchalni-ikony","Вінчальні ікони","Wedding icons","Icoane de cununie"],
   ["nabory-khreshchennia","Набори для хрещення","Baptism sets","Seturi de botez"]]},
+ {id:"zakladky", n:{uk:"Закладки для книг",en:"Bookmarks",ro:"Semne de carte"}, s:[
+  ["zakladky","Закладки для книг","Bookmarks","Semne de carte"]]},
  {id:"podarunky", n:{uk:"Подарунки та авторські роботи",en:"Gifts & signature works",ro:"Cadouri și lucrări de autor"}, s:[
-  ["zakladky","Закладки для книг","Bookmarks","Semne de carte"],
   ["avtorski-roboty","Авторські роботи","Signature works","Lucrări de autor"],
   ["zaponky","Запонки","Cufflinks","Butoni"]]}
 ];
@@ -1078,7 +1079,16 @@ const ITEMS = [
   base:{uk:"Дерево",en:"Wood",ro:"Lemn"},
   size:null,
   options:{uk:"Можливо виготовити з образом іншого святого або з елементами з золота",en:"Can be made with an image of another saint or with solid gold elements",ro:"Poate fi realizată cu chipul altui sfânt sau cu elemente din aur"},
-  price:130}
+  price:130},
+ {id:"zakladka-1", art:"PD-003", section:"zakladky", hero:false, added:"2026-12-14", isNew:false,
+  photos:["img/zakladka-1-1.jpg","img/zakladka-1-2.jpg"],
+  name:{uk:"Закладка зі святителем Миколаєм Чудотворцем",en:"Bookmark with St Nicholas the Wonderworker",ro:"Semn de carte cu Sfântul Ierarh Nicolae"},
+  metal:{uk:"Срібло 925, німб із позолотою",en:"Silver 925, gilded halo",ro:"Argint 925, nimb aurit"},
+  stones:null,
+  size:null,
+  desc:{uk:"Ручне гравіювання. Угорі святитель Миколай у архієрейському вбранні: правою рукою благословляє, у лівій тримає Євангеліє; з боків напис грецькою «Ο ΑΓΙΟΣ ΝΙΚΟΛΑΟΣ». Нижче квітковий орнамент із хрестом, а під ним сюжет про трьох бідних дів: святий таємно підкидає в оселю мішечки із золотом, щоб урятувати сестер від нужди й дати їм посаг. Знизу знову орнамент із хрестом.",en:"Hand engraving. At the top, St Nicholas in bishop's vestments blesses with his right hand and holds the Gospel in his left; the Greek inscription \u201cΟ ΑΓΙΟΣ ΝΙΚΟΛΑΟΣ\u201d runs on both sides. Below is a floral ornament with a cross, then the story of the three poor sisters: the saint secretly throws bags of gold into their home to save them from poverty and provide their dowry. Another cross ornament closes the bottom.",ro:"Gravură manuală. Sus, Sfântul Nicolae în veșmânt arhieresc binecuvântează cu dreapta și ține Evanghelia în stânga; de o parte și de alta, inscripția greacă „Ο ΑΓΙΟΣ ΝΙΚΟΛΑΟΣ”. Dedesubt, un ornament floral cu cruce, apoi scena celor trei fete sărace: sfântul aruncă pe ascuns pungi cu aur în casa lor, ca să le scape de sărăcie și să le asigure zestrea. Jos, un alt ornament cu cruce."},
+  options:{uk:"Німб можливий із золота замість позолоти. Можливі закладки з іншими святими й сюжетами",en:"The halo can be made of solid gold instead of gilding. Bookmarks with other saints and scenes are possible",ro:"Nimbul poate fi din aur în loc de aurire. Sunt posibile semne de carte cu alți sfinți și alte scene"},
+  price:120}
 ];
 
 /* ====== ТЕКСТИ ====== */
