@@ -2,7 +2,7 @@
 <html lang="uk">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="20261214153917">
+<meta name="build" content="20261214154109">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Саранчук — ювелірна майстерня</title>
 <meta name="description" content="Ювелірна майстерня Саранчук. Церковне начиння та наперсні хрести у філіграні зі срібла й золота, ручна робота на замовлення, доставка по всьому світу">
@@ -221,9 +221,10 @@ header{position:sticky;top:0;z-index:20;background:rgba(0,0,0,.92);backdrop-filt
 .occ h3{font-size:21px;margin-bottom:6px}
 .occ p{color:var(--muted);font-size:15px}
 .lead{font-size:18px;max-width:760px}
-.about-grid{display:grid;grid-template-columns:1fr 340px;gap:40px;align-items:center}
+.mvids{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.about-grid{display:grid;grid-template-columns:1fr 560px;gap:40px;align-items:center}
 .maister{width:100%;aspect-ratio:9/16;object-fit:cover;border:1px solid var(--line);background:#0d0d0c}
-@media (max-width:760px){.about-grid{grid-template-columns:1fr;gap:24px}.maister{max-width:340px;margin:0 auto}}
+@media (max-width:760px){.about-grid{grid-template-columns:1fr;gap:24px}.mvids{max-width:520px;margin:0 auto;gap:8px}}
 .about p{max-width:760px;font-size:17px;margin-bottom:14px}
 
 /* faq */
@@ -1324,7 +1325,7 @@ function home(){
     <div><h2>${t("aboutH")}</h2><div class="rule"></div>
     ${t("about").map(p=>`<p>${p}</p>`).join("")}
     <p class="remark">${t("remark")}</p></div>
-    <video class="maister" src="img/maister.mp4" poster="img/maister.jpg" muted autoplay loop playsinline preload="metadata"></video>
+    <div class="mvids"><video class="maister" src="img/maister.mp4" poster="img/maister.jpg" muted autoplay loop playsinline preload="metadata"></video><video class="maister" src="img/zakladka-1-video.mp4" poster="img/zakladka-1-video.jpg" muted autoplay loop playsinline preload="metadata"></video></div>
   </div></section>
 
   <section class="trust"><div class="wrap"><div class="trustg">${t("trust").map((x,k)=>`<div class="tr"><svg viewBox="0 0 24 24" aria-hidden="true">${TRUST_ICONS[k]}</svg>${x}</div>`).join("")}</div></div></section>
