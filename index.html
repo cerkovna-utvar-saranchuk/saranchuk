@@ -2,7 +2,7 @@
 <html lang="uk">
 <head>
 <meta charset="utf-8">
-<meta name="build" content="20261221113811">
+<meta name="build" content="20261222005238">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Саранчук — ювелірна майстерня</title>
 <meta name="description" content="Ювелірна майстерня Саранчук. Церковне начиння та наперсні хрести у філіграні зі срібла й золота, ручна робота на замовлення, доставка по всьому світу">
@@ -171,6 +171,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(0,0,0,.92);backdrop-filt
 .it p{padding:12px 14px 4px;font-family:var(--serif);font-size:17px}
 .cprice{display:block;padding:0 14px 14px;margin-top:-6px;font-family:var(--serif);font-size:17px;color:var(--bronze2)}
 .it small{display:block;padding:0 14px 14px;color:var(--muted);font-size:13px}
+.intro{max-width:720px;color:var(--text2,#bdb6aa);line-height:1.7;margin:0 0 22px}
 .new{position:absolute;top:10px;left:10px;background:var(--bronze);color:#111;font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:3px 8px}
 .empty{color:var(--muted);padding:30px 0}
 
@@ -294,6 +295,11 @@ const INSTA_PHOTOS = [];       // вибрані фото для блоку Inst
 
 /* ====== ГРУПИ ТА РОЗДІЛИ ====== */
 const GROUPS = [
+ {id:"idei", hideIfEmpty:true, n:{uk:"Каталог ідей",en:"Idea catalogue",ro:"Catalog de idei"},
+  intro:{uk:"Каталог ідей: це концепції виробів, які ми можемо виготовити. Це не готові роботи з наявності, а візуальні задуми. Кожен виріб виконується під замовлення, і ми адаптуємо його під ваші побажання: образ, метал, розмір і деталі. Ціна вказана орієнтовно.",
+         en:"The idea catalogue shows concepts of pieces we can make. These are not ready-made items in stock but visual designs. Every piece is made to order and adapted to your wishes: the image, metal, size and details. Prices are approximate.",
+         ro:"Catalogul de idei prezintă concepte de piese pe care le putem realiza. Nu sunt piese gata din stoc, ci idei vizuale. Fiecare piesă se execută la comandă și se adaptează dorințelor dumneavoastră: imaginea, metalul, dimensiunea și detaliile. Prețurile sunt orientative."},
+  s:[["idei","Концепції","Concepts","Concepte"]]},
  {id:"krosy", n:{uk:"Наперсні хрести та панагії",en:"Pectoral crosses & panagias",ro:"Cruci pectorale și panaghii"}, s:[
   ["naperstni-khresty","Наперсні хрести","Pectoral crosses","Cruci pectorale"],
   ["khresty-moshchovyky","Наперсні хрести-мощовики","Reliquary pectoral crosses","Cruci pectorale-relicvar"],
@@ -1132,7 +1138,7 @@ uk:{
  allCats:"Усі категорії", heroCat:"Переглянути каталог", heroCustom:"Індивідуальне замовлення", customH:"Ваша ідея. Наша майстерність", customLead2:"Ми створюємо ювелірні вироби, які відображають ваші побажання та мають особливе значення. Оберіть дизайн, дорогоцінний метал, каміння й декоративні елементи, а ми допоможемо втілити вашу ідею.", customBtn:"Обговорити замовлення", aboutH:"Кожна деталь має значення", trust:["Ручне виготовлення","Срібло та золото","Індивідуальний підхід","1 рік гарантійного обслуговування"], restCta:"Отримати консультацію щодо реставрації", restMsg:"Добрий день! Хочу проконсультуватися щодо реставрації виробу.", popT:"Популярні вироби", customT:"Індивідуальне виготовлення", stonesT:"Оберіть колір каміння", customLead:"Кожен виріб ми створюємо під вас: обираєте метал, каміння, образ, довжину ланцюжка, гравіювання — або надсилаєте власний ескіз. Напишіть нам, і ми безкоштовно проконсультуємо.", consultMsg:"Добрий день! Хочу замовити виріб за індивідуальним задумом.", via:"Написати у", tgCopied:"Повідомлення скопійовано — вставте його в чат", sPh:"Пошук: назва чи артикул", sRes:"Результати пошуку", sNone:"Нічого не знайдено. Напишіть нам — можливо, ми виготовимо саме те, що ви шукаєте.", h1:"Філігрань ручної роботи", h1sub:"Кожен виріб неповторний",
  remark:"Кожен наш виріб створюється вручну, тому двох однакових не буває. Ми постійно вдосконалюємо майстерність, і ваш виріб може відрізнятися від фото в деталях — він буде саме вашим.",
  processT:"Як народжується виріб", process:["Розробка ескізу","Скручування дроту","Набір узору","Пайка","Вставка каміння","Готовий виріб","Пакування"],
- catalogT:"Каталог", newT:"Новинки", newBadge:"Новинка", items:"виробів",
+ catalogT:"Каталог", newT:"Новинки", newBadge:"Новинка", conceptBadge:"Концепція", conceptNote:"Це концепція виробу: ми можемо виготовити його під замовлення й адаптувати під ваші побажання. Ціна орієнтовна.",  items:"виробів",
  orderT:"Як замовити", steps:["Напишіть нам будь-якою зручною для вас мовою","Погоджуємо деталі","Доставляємо по всьому світу з гарантією"],
  terms:"Терміни виготовлення індивідуальні й залежать від складності виробу, тому ми домовляємося про них заздалегідь.",
  giftT:"Подарунок священнику", giftLead:"Шукаєте особливий подарунок для священника? Виріб ручної роботи зі срібла стане пам'ятним знаком вашої вдячності.",
@@ -1163,7 +1169,7 @@ en:{
  allCats:"All categories", heroCat:"View the catalogue", heroCustom:"Made to order", customH:"Your idea. Our craftsmanship", customLead2:"We create jewellery that reflects your wishes and carries a special meaning. Choose the design, precious metal, stones and decorative elements, and we will help bring your idea to life.", customBtn:"Discuss your order", aboutH:"Every detail matters", trust:["Handmade","Silver and gold","Individual approach","1-year warranty service"], restCta:"Get a restoration consultation", restMsg:"Hello! I would like a consultation about restoring a piece.", popT:"Popular pieces", customT:"Made to order", stonesT:"Choose the colour of the stones", customLead:"Every piece is made for you: choose the metal, stones, image, chain length and engraving — or send your own sketch. Write to us for a free consultation.", consultMsg:"Hello! I would like to order a custom piece.", via:"Write on", tgCopied:"Message copied — paste it into the chat", sPh:"Search: name or item no.", sRes:"Search results", sNone:"Nothing found. Write to us — we may be able to make exactly what you are looking for.", h1:"Handmade filigree", h1sub:"Every piece is one of a kind",
  remark:"Each of our pieces is made by hand, so no two are ever alike. We keep refining our craft, and your piece may differ from the photo in details — it will be truly yours.",
  processT:"How a piece is born", process:["Designing the sketch","Twisting the wire","Building the pattern","Soldering","Setting the stones","The finished piece","Packaging"],
- catalogT:"Catalogue", newT:"New arrivals", newBadge:"New", items:"pieces",
+ catalogT:"Catalogue", newT:"New arrivals", newBadge:"New", conceptBadge:"Concept", conceptNote:"This is a concept: we can make it to order and adapt it to your wishes. The price is approximate.",  items:"pieces",
  orderT:"How to order", steps:["Write to us in any language you like","We agree on the details","We deliver worldwide, with a warranty"],
  terms:"Production times are individual and depend on the complexity of the piece, so we agree on them in advance.",
  giftT:"A gift for a priest", giftLead:"Looking for a special gift for a priest? A handmade silver piece will be a lasting token of your gratitude.",
@@ -1194,7 +1200,7 @@ ro:{
  allCats:"Toate categoriile", heroCat:"Vezi catalogul", heroCustom:"Comandă personalizată", customH:"Ideea dumneavoastră. Măiestria noastră", customLead2:"Realizăm bijuterii care reflectă dorințele dumneavoastră și au o semnificație deosebită. Alegeți designul, metalul prețios, pietrele și elementele decorative, iar noi vă ajutăm să vă materializați ideea.", customBtn:"Discutați comanda", aboutH:"Fiecare detaliu contează", trust:["Lucrat manual","Argint și aur","Abordare individuală","1 an service de garanție"], restCta:"Consultație pentru restaurare", restMsg:"Bună ziua! Aș dori o consultație privind restaurarea unei piese.", popT:"Piese populare", customT:"Realizare la comandă", stonesT:"Alegeți culoarea pietrelor", customLead:"Fiecare piesă o realizăm pentru dumneavoastră: alegeți metalul, pietrele, icoana, lungimea lanțului și gravura — sau trimiteți propria schiță. Scrieți-ne pentru o consultație gratuită.", consultMsg:"Bună ziua! Aș dori să comand o piesă personalizată.", via:"Scrieți pe", tgCopied:"Mesaj copiat — lipiți-l în chat", sPh:"Căutare: denumire sau cod", sRes:"Rezultatele căutării", sNone:"Nu am găsit nimic. Scrieți-ne — poate realizăm exact ce căutați.", h1:"Filigran lucrat manual", h1sub:"Fiecare piesă este unică",
  remark:"Fiecare piesă a noastră este lucrată manual, de aceea nu există două identice. Ne perfecționăm continuu meșteșugul, iar piesa dumneavoastră poate diferi de fotografie în detalii — va fi cu adevărat a dumneavoastră.",
  processT:"Cum se naște o piesă", process:["Realizarea schiței","Răsucirea firului","Compunerea modelului","Lipirea","Montarea pietrelor","Piesa finită","Ambalarea"],
- catalogT:"Catalog", newT:"Noutăți", newBadge:"Nou", items:"piese",
+ catalogT:"Catalog", newT:"Noutăți", newBadge:"Nou", conceptBadge:"Concept", conceptNote:"Acesta este un concept: îl putem realiza la comandă și adapta dorințelor dumneavoastră. Prețul este orientativ.",  items:"piese",
  orderT:"Cum comandați", steps:["Scrieți-ne în orice limbă vă este comod","Stabilim împreună detaliile","Livrăm în toată lumea, cu garanție"],
  terms:"Termenele de execuție sunt individuale și depind de complexitatea piesei, de aceea le stabilim din timp.",
  giftT:"Un dar pentru preot", giftLead:"Căutați un dar deosebit pentru un preot? O piesă din argint lucrată manual va fi un semn durabil al recunoștinței dumneavoastră.",
@@ -1233,6 +1239,7 @@ const SECTIONS = {};
 GROUPS.forEach(g => g.s.forEach(s => { if(!SECTIONS[s[0]]) SECTIONS[s[0]] = {id:s[0], n:s, groups:[]}; SECTIONS[s[0]].groups.push(g); }));
 const secName = id => SECTIONS[id].n[LI[lang]];
 const itemsIn = sid => ITEMS.filter(i => i.section === sid);
+const visibleGroups = () => GROUPS.filter(g => !g.hideIfEmpty || ITEMS.some(i => g.s.some(s => s[0] === i.section)));
 const itemsInGroup = g => ITEMS.filter(i => g.s.some(s => s[0] === i.section));
 const isNew = i => { if(!i.isNew) return false; const d = (Date.now() - new Date(i.added)) / 864e5; return d <= 61; };
 
@@ -1252,7 +1259,7 @@ function cardPrice(i){
 }
 
 function itemCard(i){
-  return `<a class="it" href="#item-${i.id}">${isNew(i)?`<span class="new">${t("newBadge")}</span>`:""}
+  return `<a class="it" href="#item-${i.id}">${i.concept?`<span class="new">${t("conceptBadge")}</span>`:isNew(i)?`<span class="new">${t("newBadge")}</span>`:""}
    <img src="${i.photos[0]}" alt="${esc(i.name[lang])}" loading="lazy"><p>${esc(i.name[lang])}</p><small>${i.art} · ${esc(i.metal[lang])}</small>${cardPrice(i)}</a>`;
 }
 
@@ -1304,11 +1311,11 @@ function home(){
 
   <section id="catalog"><div class="wrap">
     <h2>${t("catalogT")}</h2><div class="rule"></div>
-    <div class="tiles">${GROUPS.map((g,k)=>{const its=itemsInGroup(g);return `
+    <div class="tiles">${visibleGroups().map((g,k)=>{const its=itemsInGroup(g);return `
       <a class="tile${k>=6?" more":""}" href="#group-${g.id}"><div class="tp">${its[0]?`<img src="${its[0].photos[0]}" alt="" loading="lazy">`:`<div class="ph">✦</div>`}</div>
       <div class="cap"><b>${g.n[lang]}</b><small>${its.length} ${t("items")}</small></div></a>`}).join("")}
     </div>
-    ${GROUPS.length>6?`<button class="herobtn allcats" onclick="this.previousElementSibling.classList.add('open');this.remove()">${t("allCats")}</button>`:""}
+    ${visibleGroups().length>6?`<button class="herobtn allcats" onclick="this.previousElementSibling.classList.add('open');this.remove()">${t("allCats")}</button>`:""}
   </div></section>
 
   ${PROCESS_VIDEOS.length?`<section><div class="wrap">
@@ -1386,7 +1393,8 @@ function groupPage(g, activeSec){
   return `<section style="border:0"><div class="wrap">
     <div class="crumbs"><a href="#">${t("home")}</a> / ${activeSec?`<a href="#group-${g.id}">${g.n[lang]}</a>`:g.n[lang]}</div>
     <h2>${activeSec?secName(activeSec):g.n[lang]}</h2><div class="rule"></div>
-    <div class="chips">${secs.map(s=>`<a class="${s===activeSec?"on":""}" href="#section-${s}">${secName(s)}</a>`).join("")}</div>
+    ${g.intro?`<p class="intro">${g.intro[lang]}</p>`:""}
+    <div class="chips"${secs.length<2?` style="display:none"`:""}>${secs.map(s=>`<a class="${s===activeSec?"on":""}" href="#section-${s}">${secName(s)}</a>`).join("")}</div>
     ${list.length?`<div class="items">${list.map(itemCard).join("")}</div>`:`<p class="empty">${t("empty")}</p>`}
   </div></section>${contacts()}`;
 }
@@ -1403,7 +1411,7 @@ function itemPage(i){
         ${(i.photos.length+(i.video?1:0))>1?`<div class="thumbs">${i.photos.map((p,k)=>`<img src="${p}" class="${k?"":"on"}" data-p="${p}" alt="">`).join("")}${i.video?`<span class="vth"><img src="${i.video.poster}" data-p="${i.video.poster}" data-v="${i.video.src}" alt=""><i>&#9654;</i></span>`:""}</div>`:""}
       </div>
       <div>
-        ${isNew(i)?`<div class="eyebrow">${t("newBadge")}</div>`:""}
+        ${i.concept?`<div class="eyebrow">${t("conceptBadge")}</div>`:isNew(i)?`<div class="eyebrow">${t("newBadge")}</div>`:""}
         <h1>${esc(i.name[lang])}</h1>
         <div class="art">${t("fArt")}: ${i.art}</div>
         ${i.desc?`<p class="desc">${esc(i.desc[lang])}</p>`:""}
@@ -1417,7 +1425,7 @@ function itemPage(i){
         </ul>
         ${i.prices?`<div class="prices">${i.prices.map(x=>`<div class="prow"><span>${esc(x.l[lang])}</span><b>${money(x.p)}</b></div>`).join("")}</div>`:`<div class="price">${price}</div>`}
         ${i.priceInfo?`<p class="pinfo">${esc(i.priceInfo[lang])}</p>`:""}
-        <p class="note">${t("priceNote")}</p>
+        ${i.concept?`<p class="note">${t("conceptNote")}</p>`:""}<p class="note">${t("priceNote")}</p>
         <div class="asklabel">${t("ask")}</div>
         ${askButtons(t("wa")(i.name[lang]+" ("+i.art+")", url))}
       </div>
@@ -1450,7 +1458,7 @@ function render(){
   document.querySelectorAll("[data-t]").forEach(e=>e.textContent=t(e.dataset.t));
   $("#logoImg").alt = t("logo"); $("#logoSub").textContent = t("logoSub");
   $("#langs").innerHTML = ["uk","en","ro"].map(l=>`<button class="${l===lang?"on":""}" data-l="${l}">${l==="uk"?"UA":l.toUpperCase()}</button>`).join("");
-  $("#menuList").innerHTML = GROUPS.map(g=>`<details><summary>${g.n[lang]}</summary>${g.s.map(s=>`<a href="#section-${s[0]}">${s[LI[lang]]}</a>`).join("")}</details>`).join("");
+  $("#menuList").innerHTML = visibleGroups().map(g=>`<details><summary>${g.n[lang]}</summary>${g.s.map(s=>`<a href="#section-${s[0]}">${s[LI[lang]]}</a>`).join("")}</details>`).join("");
   sinput.placeholder = t("sPh");
   $("#foot").innerHTML = `<img class="flogo" src="img/logo-full.png" alt="${t("logo")}">${t("copy")}`;
 
